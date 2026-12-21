@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "jkRestaurant Admin",
+    "slug": "jkrestaurant-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "jkrestaurant",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jkrestaurant.admin"
+    },
+    "android": {
+      "package": "com.jkrestaurant.admin",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0F24",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#0A0F24"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#FF7A00"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
